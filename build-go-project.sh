@@ -66,9 +66,7 @@ downloadDependencies() {
 }
 
 tests() {
-	# NOTE: the race detector does not work without C compiler and right now our image does not include it
-	# go test -race ./...
-	go test ./...
+	go test -race ./...
 }
 
 codeGeneration() {

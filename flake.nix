@@ -11,6 +11,7 @@
         name = "buildkit-golang-tools";
         paths = with pkgs; [
           bashInteractive
+          stdenv.cc  # CGO support (needed by `$ go test -race` which is good to enable by default in CI)
           coreutils
           findutils
           gnugrep
